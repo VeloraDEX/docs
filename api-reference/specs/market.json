@@ -213,7 +213,7 @@
       },
       "ChainId": {
         "type": "integer",
-        "description": "EVM chain ID. Supported values today include 1 (Mainnet), 10 (Optimism), 56 (BSC), 137 (Polygon), 8453 (Base), 42161 (Arbitrum), 43114 (Avalanche), 100 (Gnosis). The set is open — call GET /chains for the live list.",
+        "description": "EVM chain ID. Supported values today include 1 (Mainnet), 10 (Optimism), 56 (BSC), 137 (Polygon), 8453 (Base), 42161 (Arbitrum), 43114 (Avalanche), 100 (Gnosis), 999 (HyperEVM). The set is open — call GET /chains for the live list.",
         "example": 1
       },
       "TokenAmount": {
