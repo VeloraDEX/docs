@@ -57,9 +57,7 @@ The Market router. All Market [`POST /transactions/:chainId`](/api-reference/mar
 
 ### Executors
 
-Contracts that Augustus v6.2 can call to carry out a Market swap route. Security is enforced by Augustus v6.2, not by the executor: it checks the final output against the user's minimum and reverts the swap if it falls short. Augustus v6.2 is also the only spender for Market swaps, so never approve tokens to an executor.
-
-Executors are set per chain and can change at any time, so don't hardcode their addresses. Look up the current ones in the `Executors` field of the contracts endpoint, for example on Ethereum: [`https://api.velora.xyz/adapters/contracts?network=1&version=6.2`](https://api.velora.xyz/adapters/contracts?network=1&version=6.2). For another chain, set `network` to its [chain ID](#supported-chains).
+Contracts Augustus v6.2 calls to execute Market swaps. They are chain dependent and can change at any time, as security is enforced by Augustus v6.2. See the [current executors](https://api.velora.xyz/adapters/contracts?network=1&version=6.2) (set `network` to your [chain ID](#supported-chains)).
 
 ### Augustus v6.1, v5
 
