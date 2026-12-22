@@ -780,6 +780,7 @@
           "partnerFeeBps": { "type": "integer", "minimum": 0, "maximum": 200, "default": 0 },
           "partnerTakesSurplus": { "type": "boolean", "default": false },
           "capSurplus": { "type": "boolean", "default": true },
+          "isDirectFeeTransfer": { "type": "boolean", "default": false, "description": "Send the partner fee or surplus share to the partner address on each fill rather than accruing it in the Delta contract. Ignored when the order has no partner address." },
           "orderType": { "type": "string", "enum": ["Order", "ProductiveOrder", "ExternalOrder", "TWAPOrder", "TWAPBuyOrder"], "default": "Order" },
           "handler": { "type": "string", "description": "Required for `ExternalOrder`." },
           "data": { "type": "string", "description": "Required for `ExternalOrder`. Handler-specific encoded bytes." },
