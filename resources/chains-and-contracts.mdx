@@ -55,6 +55,10 @@ Each contract is also the ERC-20 spender for its execution mode — approve Augu
 
 The Market router. All Market [`POST /transactions/:chainId`](/api-reference/market/transactions) calldata targets the Augustus v6.2 contract on the requested chain. Deployed at the same address across every Market-enabled chain.
 
+### Executors
+
+Contracts Augustus v6.2 calls to execute Market swaps. They are chain dependent and can change at any time, as security is enforced by Augustus v6.2. See the [current executors](https://api.velora.xyz/adapters/contracts?network=1) (set `network` to your [chain ID](#supported-chains)).
+
 ### Augustus v6.1, v5
 
 Legacy router versions. Still operational but new integrations should target v6.2. Calldata returned by the Market API automatically uses v6.2 unless overridden. Migration: [Augustus v5 → v6.2](/resources/migrations/augustus-v5-to-v6-2).

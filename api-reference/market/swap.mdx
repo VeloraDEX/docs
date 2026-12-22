@@ -85,7 +85,7 @@ A `200` returns two objects:
 
 - **`userAddress`** (required) — the caller, used as the tx `from` and for fee/surplus accounting. When using an intermediary contract, `userAddress` should correspond to `msg.sender` and `receiver` to the recipient.
 - **`slippage`** — basis points: `100` = 1%, `250` = 2.5%, max `10000`.
-- **`version`** — always pass `6.2` (Augustus v6.2); when omitted the API falls back to the legacy v5 router.
+- **`version`** — defaults to `6.2` (Augustus v6.2); pass `5` only if you need the legacy v5 router.
 - **`partner` / `partnerFeeBps` / `partnerAddress`** — monetize the swap; `isSurplusToUser` and `isDirectFeeTransfer` control surplus and fee routing. See [Monetization](/overview/monetization).
 
 ## Related pages

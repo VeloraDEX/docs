@@ -40,7 +40,7 @@
           { "name": "destTokenTransferFee", "in": "query", "required": false, "schema": { "type": "string" }, "description": "Tax in basis points charged on destToken transfers." },
           { "name": "srcTokenDexTransferFee", "in": "query", "required": false, "schema": { "type": "string" }, "description": "Tax in BPS charged only on DEX swaps for srcToken." },
           { "name": "destTokenDexTransferFee", "in": "query", "required": false, "schema": { "type": "string" }, "description": "Tax in BPS charged only on DEX swaps for destToken." },
-          { "name": "version", "in": "query", "required": false, "schema": { "type": "string", "enum": ["5", "6.2"], "default": "5" }, "example": "6.2", "description": "Protocol version. Always pass `6.2` (Augustus v6.2, what these docs cover); when omitted the API falls back to the legacy v5 router." },
+          { "name": "version", "in": "query", "required": false, "schema": { "type": "string", "enum": ["5", "6.2"], "default": "6.2" }, "example": "6.2", "description": "Protocol version. Defaults to `6.2` (Augustus v6.2, what these docs cover); pass `5` only if you need the legacy v5 router." },
           { "name": "excludeContractMethodsWithoutFeeModel", "in": "query", "required": false, "schema": { "type": "boolean", "default": false }, "description": "Exclude contract methods that don't support the fee model." },
           { "name": "ignoreBadUsdPrice", "in": "query", "required": false, "schema": { "type": "boolean", "default": false }, "description": "Skip the USD-price availability check." }
         ],
@@ -110,7 +110,7 @@
           { "name": "destTokenTransferFee", "in": "query", "required": false, "schema": { "type": "string" }, "description": "Tax in basis points charged on destToken transfers." },
           { "name": "srcTokenDexTransferFee", "in": "query", "required": false, "schema": { "type": "string" }, "description": "DEX-specific tax in basis points charged on srcToken transfers." },
           { "name": "destTokenDexTransferFee", "in": "query", "required": false, "schema": { "type": "string" }, "description": "DEX-specific tax in basis points charged on destToken transfers." },
-          { "name": "version", "in": "query", "required": false, "schema": { "type": "string", "enum": ["5", "6.2"], "default": "5" }, "example": "6.2", "description": "Protocol version. Always pass `6.2` (Augustus v6.2, what these docs cover); when omitted the API falls back to the legacy v5 router." },
+          { "name": "version", "in": "query", "required": false, "schema": { "type": "string", "enum": ["5", "6.2"], "default": "6.2" }, "example": "6.2", "description": "Protocol version. Defaults to `6.2` (Augustus v6.2, what these docs cover); pass `5` only if you need the legacy v5 router." },
           { "name": "ignoreBadUsdPrice", "in": "query", "required": false, "schema": { "type": "boolean", "default": false }, "description": "Skip the USD-price availability check." },
           { "name": "takeSurplus", "in": "query", "required": false, "schema": { "type": "boolean", "default": false }, "description": "Collect positive slippage as surplus. Works with partnerAddress." },
           { "name": "isCapSurplus", "in": "query", "required": false, "schema": { "type": "boolean", "default": true }, "description": "Cap collected surplus at 1%." },
